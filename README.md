@@ -1,0 +1,3 @@
+# Yavav Books — GitHub Scaffold
+...
+(כאן יהיה כל התוכן המלא של ה־README מהמסמך למעלה)
